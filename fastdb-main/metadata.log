@@ -1,0 +1,17 @@
+2026/01/26 23:19:38 Metadata service started on port 9000
+2026/01/26 23:20:15 Metadata: Accepted connection from [::1]:60514
+2026/01/26 23:20:15 Metadata: Primary registered - Node 1 (port 8001) [was Node 1]
+2026/01/26 23:20:25 Metadata: Accepted connection from [::1]:60522
+2026/01/26 23:20:25 Metadata: Client client-1769444425615768000 subscribed to primary updates
+2026/01/26 23:20:29 Metadata: Accepted connection from [::1]:60525
+2026/01/26 23:20:29 Metadata: Primary info requested by client-1769444425615768000 - Node 1 (port 8001)
+2026/01/26 23:20:45 Metadata: Accepted connection from [::1]:60540
+2026/01/26 23:20:45 Metadata: Primary registered - Node 3 (port 8003) [was Node 1]
+2026/01/26 23:20:45 Metadata: Accepted connection from [::1]:60548
+2026/01/26 23:20:45 Metadata: Primary registered - Node 3 (port 8003) [was Node 3]
+2026/01/26 23:21:38 Metadata: Removed stale subscriber client-1769444425615768000
+2026/01/26 23:21:46 Metadata: Accepted connection from [::1]:60682
+2026/01/26 23:21:46 Metadata: Primary info requested by client-1769444425615768000 - Node 3 (port 8003)
+2026/01/26 23:23:08 Metadata: Removed stale subscriber client-1769444425615768000
+2026/01/26 23:25:15 Failed to listen on port 9000:listen tcp :9000: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/26 23:25:18 Failed to listen on port 9000:listen tcp :9000: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.

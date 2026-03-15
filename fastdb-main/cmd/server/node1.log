@@ -1,0 +1,361 @@
+2026/01/26 21:31:45 Node 1: Starting as PRIMARY on port 8001
+2026/01/26 21:31:45 Node 1: Server started successfully on port 8001
+2026/01/26 21:31:48 Node 1: Primary ready to accept connections
+2026/01/26 21:34:40 Node 1: Accepted connection from [::1]:57791
+2026/01/26 21:35:03 Node 1: Set called - Bucket: users, Key: name
+2026/01/26 21:35:03 Successfully replicated set to node 3
+2026/01/26 21:35:03 Successfully replicated set to node 2
+2026/01/26 21:36:24 Node 1: Get called - Bucket: users, Key: name
+2026/01/26 21:36:37 Node 1: Get called - Bucket: users, Key: 1
+2026/01/26 21:36:40 Node 1: Get called - Bucket: users, Key: name
+2026/01/26 21:36:41 Node 1: Get called - Bucket: users, Key: name
+2026/01/26 21:44:09 Node 1: Get called - Bucket: users, Key: name
+2026/01/26 21:44:09 Node 1: Get called - Bucket: users, Key: name
+2026/01/26 22:12:00 Node 1: Starting as PRIMARY on port 8001
+2026/01/26 22:12:00 Node 1: Server started successfully on port 8001
+2026/01/26 22:12:05 Node 1: Primary starting heartbeats
+2026/01/26 22:13:12 Node 1: Starting as PRIMARY on port 8001
+2026/01/26 22:13:12 Node 1: Server started successfully on port 8001
+2026/01/26 22:13:17 Node 1: Primary starting heartbeats
+2026/01/26 22:13:36 Node 1: Accepted connection from [::1]:58366
+2026/01/26 22:13:36 Node 1: WhoIsPrimary called - Primary is node 1 on port 8001
+2026/01/26 22:13:53 Node 1: Accepted connection from [::1]:58380
+2026/01/26 22:13:53 Node 1: WhoIsPrimary called - Primary is node 1 on port 8001
+2026/01/26 22:13:53 Node 1: Accepted connection from [::1]:58381
+2026/01/26 22:13:53 Node 1: Set called - Bucket: users, Key: 1
+2026/01/26 22:13:53 Successfully replicated set to node 2
+2026/01/26 22:13:53 Successfully replicated set to node 3
+2026/01/26 22:14:00 Node 1: Accepted connection from [::1]:58388
+2026/01/26 22:14:00 Node 1: Get called - Bucket: users, Key: 1
+2026/01/26 22:14:04 Node 1: Accepted connection from [::1]:58393
+2026/01/26 22:14:04 Node 1: Get called - Bucket: users, Key: 1
+2026/01/26 22:14:19 Node 1: Accepted connection from [::1]:58406
+2026/01/26 22:14:19 Node 1: WhoIsPrimary called - Primary is node 1 on port 8001
+2026/01/26 22:14:19 Node 1: Accepted connection from [::1]:58407
+2026/01/26 22:14:19 Node 1: Set called - Bucket: users, Key: 1
+2026/01/26 22:14:19 Successfully replicated set to node 3
+2026/01/26 22:14:19 Successfully replicated set to node 2
+2026/01/26 22:14:24 Node 1: Accepted connection from [::1]:58416
+2026/01/26 22:14:24 Node 1: Get called - Bucket: users, Key: 1
+2026/01/26 22:14:52 Node 1: Starting as PRIMARY on port 8001
+2026/01/26 22:14:52 Failed to listen on port:listen tcp :8001: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/26 22:15:01 Node 1: Accepted connection from [::1]:58446
+2026/01/26 22:15:01 Node 1: WhoIsPrimary called - Primary is node 1 on port 8001
+2026/01/26 22:15:01 Node 1: Accepted connection from [::1]:58447
+2026/01/26 22:15:01 Node 1: Set called - Bucket: users, Key: 1
+2026/01/26 22:15:01 Successfully replicated set to node 3
+2026/01/26 22:15:01 Successfully replicated set to node 2
+2026/01/26 22:15:29 Node 1: Accepted connection from [::1]:58471
+2026/01/26 22:15:29 Node 1: WhoIsPrimary called - Primary is node 1 on port 8001
+2026/01/26 22:15:29 Node 1: Accepted connection from [::1]:58472
+2026/01/26 22:15:29 Node 1: Set called - Bucket: users, Key: 1
+2026/01/26 22:15:29 Successfully replicated set to node 3
+2026/01/26 22:15:29 Successfully replicated set to node 2
+2026/01/26 22:16:11 Node 1: Accepted connection from [::1]:58513
+2026/01/26 22:16:11 Node 1: WhoIsPrimary called - Primary is node 1 on port 8001
+2026/01/26 22:16:11 Node 1: Accepted connection from [::1]:58514
+2026/01/26 22:16:11 Node 1: Set called - Bucket: users, Key: 1
+2026/01/26 22:16:11 Successfully replicated set to node 3
+2026/01/26 22:16:11 Successfully replicated set to node 2
+2026/01/26 22:28:46 Node 1: Starting as PRIMARY on port 8001
+2026/01/26 22:28:46 Failed to listen on port:listen tcp :8001: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/26 22:29:55 Node 1: Accepted connection from [::1]:59181
+2026/01/26 22:29:55 Node 1: WhoIsPrimary called - Primary is node 1 on port 8001
+2026/01/26 22:30:14 Node 1: Accepted connection from [::1]:59197
+2026/01/26 22:30:14 Node 1: WhoIsPrimary called - Primary is node 1 on port 8001
+2026/01/26 22:30:14 Node 1: Accepted connection from [::1]:59198
+2026/01/26 22:30:14 Node 1: Set called - Bucket: users, Key: 1
+2026/01/26 22:30:14 Successfully replicated set to node 3
+2026/01/26 22:30:14 Successfully replicated set to node 2
+2026/01/26 22:30:20 Node 1: Accepted connection from [::1]:59205
+2026/01/26 22:30:20 Node 1: Get called - Bucket: users, Key: 1
+2026/01/26 22:30:53 Node 1: Accepted connection from [::1]:59238
+2026/01/26 22:30:53 Node 1: Get called - Bucket: users, Key: 1
+2026/01/26 22:30:56 Node 1: Starting as PRIMARY on port 8001
+2026/01/26 22:30:56 Failed to listen on port:listen tcp :8001: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/26 22:31:18 Node 1: Accepted connection from [::1]:59261
+2026/01/26 22:31:18 Node 1: Get called - Bucket: users, Key: 1
+2026/01/26 22:31:20 Node 1: Accepted connection from [::1]:59266
+2026/01/26 22:31:20 Node 1: Get called - Bucket: users, Key: 1
+2026/01/26 22:32:04 Node 1: Accepted connection from [::1]:59304
+2026/01/26 22:32:04 Node 1: WhoIsPrimary called - Primary is node 1 on port 8001
+2026/01/26 22:32:04 Node 1: Accepted connection from [::1]:59305
+2026/01/26 22:32:04 Node 1: Set called - Bucket: users, Key: 1
+2026/01/26 22:32:04 Successfully replicated set to node 3
+2026/01/26 22:32:04 Successfully replicated set to node 2
+2026/01/26 22:44:12 Node 1: Starting as PRIMARY on port 8001
+2026/01/26 22:44:12 Node 1: Server started successfully on port 8001
+2026/01/26 22:44:17 Node 1: Primary starting heartbeats
+2026/01/26 22:44:30 Node 1: Starting as PRIMARY on port 8001
+2026/01/26 22:44:30 Failed to listen on port:listen tcp :8001: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/26 22:44:51 Node 1: Starting as PRIMARY on port 8001
+2026/01/26 22:44:51 Failed to listen on port:listen tcp :8001: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/26 22:46:59 Node 1: Accepted connection from [::1]:59655
+2026/01/26 22:46:59 Node 1: Set called - Bucket: users, Key: 1
+2026/01/26 22:46:59 Successfully replicated set to node 2
+2026/01/26 22:46:59 Successfully replicated set to node 3
+2026/01/26 22:47:05 Node 1: Accepted connection from [::1]:59663
+2026/01/26 22:47:05 Node 1: Get called - Bucket: users, Key: 1
+2026/01/26 22:53:34 Node 1: Starting as PRIMARY on port 8001
+2026/01/26 22:53:34 Node 1: Server started successfully on port 8001
+2026/01/26 22:53:39 Node 1: Primary starting heartbeats
+2026/01/26 22:53:47 Node 1: Starting as PRIMARY on port 8001
+2026/01/26 22:53:47 Failed to listen on port:listen tcp :8001: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/26 22:54:42 Node 1: Accepted connection from [::1]:59779
+2026/01/26 22:54:42 Node 1: Set called - Bucket: users, Key: 1
+2026/01/26 22:54:42 Successfully replicated set to node 2
+2026/01/26 22:54:42 Successfully replicated set to node 3
+2026/01/26 22:54:53 Node 1: Accepted connection from [::1]:59789
+2026/01/26 22:54:53 Node 1: Get called - Bucket: users, Key: 1
+2026/01/26 23:00:14 Node 1: Starting as PRIMARY on port 8001
+2026/01/26 23:00:14 Node 1: Server started successfully on port 8001
+2026/01/26 23:00:22 Node 1: Primary starting heartbeats
+2026/01/26 23:00:22 Node 1: Successfully registered as primary with metadata service
+2026/01/26 23:05:55 Node 1: Starting as PRIMARY on port 8001
+2026/01/26 23:05:55 Failed to listen on port:listen tcp :8001: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/26 23:06:44 Node 1: Accepted connection from [::1]:60156
+2026/01/26 23:06:44 Node 1: Set called - Bucket: users, Key: 1
+2026/01/26 23:06:44 Successfully replicated set to node 3
+2026/01/26 23:06:44 Successfully replicated set to node 2
+2026/01/26 23:11:16 Node 1: Starting as PRIMARY on port 8001
+2026/01/26 23:11:16 Node 1: Server started successfully on port 8001
+2026/01/26 23:11:26 Node 1: Starting as PRIMARY - will send heartbeats
+2026/01/26 23:11:26 Node 1: Starting heartbeat loop - sending every 3s
+2026/01/26 23:11:26 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:26 Node 1: Successfully registered as primary with metadata service
+2026/01/26 23:11:26 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:29 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:29 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:32 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:32 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:35 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:35 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:38 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:38 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:41 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:41 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:44 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:44 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:47 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:47 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:50 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:50 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:52 Node 1: Starting as PRIMARY on port 8001
+2026/01/26 23:11:52 Failed to listen on port:listen tcp :8001: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/26 23:11:53 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:53 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:56 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:56 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:59 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:11:59 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:02 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:02 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:05 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:05 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:08 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:08 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:11 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:11 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:14 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:14 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:17 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:17 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:20 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:20 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:23 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:23 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:26 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:26 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:29 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:29 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:32 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:32 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:35 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:35 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:38 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:38 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:41 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:41 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:44 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:44 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:47 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:47 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:50 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:50 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:53 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:53 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:56 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:56 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:59 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:12:59 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:02 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:02 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:05 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:05 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:08 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:08 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:10 Node 1: Accepted connection from [::1]:60336
+2026/01/26 23:13:10 Node 1: Set called - Bucket: users, Key: 1
+2026/01/26 23:13:10 Successfully replicated set to node 3
+2026/01/26 23:13:10 Successfully replicated set to node 2
+2026/01/26 23:13:11 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:11 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:14 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:14 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:17 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:17 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:20 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:20 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:23 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:23 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:24 Node 1: Accepted connection from [::1]:60352
+2026/01/26 23:13:24 Node 1: Get called - Bucket: users, Key: 1
+2026/01/26 23:13:26 Node 1: Accepted connection from [::1]:60355
+2026/01/26 23:13:26 Node 1: Get called - Bucket: users, Key: 1
+2026/01/26 23:13:26 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:26 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:29 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:29 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:32 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:13:32 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:17:41 Node 1: Starting as PRIMARY on port 8001
+2026/01/26 23:17:41 Node 1: Server started successfully on port 8001
+2026/01/26 23:17:51 Node 1: Starting as PRIMARY - will send heartbeats
+2026/01/26 23:17:51 Node 1: Starting heartbeat loop - sending every 3s
+2026/01/26 23:17:51 Node 1: Successfully registered as primary with metadata service
+2026/01/26 23:17:51 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:17:51 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:17:54 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:17:54 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:17:57 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:17:57 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:00 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:00 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:03 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:03 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:06 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:06 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:09 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:09 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:12 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:12 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:15 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:15 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:18 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:18 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:21 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:21 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:24 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:24 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:27 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:27 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:30 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:30 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:33 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:33 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:36 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:36 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:39 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:39 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:42 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:42 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:45 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:45 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:48 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:48 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:51 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:51 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:54 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:54 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:57 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:18:57 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:19:00 Node 1: Heartbeat call to Node 2 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:19:00 Node 1: Heartbeat call to Node 3 failed: rpc: can't find method DBService.Heartbeat
+2026/01/26 23:20:05 Node 1: Starting as PRIMARY on port 8001
+2026/01/26 23:20:05 Node 1: Server started successfully on port 8001
+2026/01/26 23:20:15 Node 1: Starting as PRIMARY - will send heartbeats
+2026/01/26 23:20:15 Node 1: Starting heartbeat loop - sending every 3s
+2026/01/26 23:20:15 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:20:15 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:20:15 Node 1: Successfully registered as primary with metadata service
+2026/01/26 23:20:18 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:20:18 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:20:21 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:20:21 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:20:24 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:20:24 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:20:27 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:20:27 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:20:29 Node 1: Accepted connection from [::1]:60526
+2026/01/26 23:20:29 Node 1: Set called - Bucket: users, Key: 1
+2026/01/26 23:20:29 Successfully replicated set to node 3
+2026/01/26 23:20:29 Successfully replicated set to node 2
+2026/01/26 23:20:30 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:20:30 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:20:33 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:20:33 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:25:10 Node 1: Starting as PRIMARY on port 8001
+2026/01/26 23:25:10 Node 1: Server started successfully on port 8001
+2026/01/26 23:25:20 Node 1: Starting as PRIMARY - will send heartbeats
+2026/01/26 23:25:20 Node 1: Starting heartbeat loop - sending every 3s
+2026/01/26 23:25:20 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:25:20 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:25:20 Node 1: Successfully registered as primary with metadata service
+2026/01/26 23:25:23 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:25:23 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:25:26 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:25:26 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:25:29 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:25:29 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:25:32 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:25:32 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:25:35 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:25:35 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:25:38 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:25:38 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:25:41 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:25:41 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:25:44 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:25:44 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:25:47 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:25:47 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:25:50 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:25:50 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:25:53 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:25:53 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:25:56 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:25:56 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:25:59 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:25:59 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:26:02 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:26:02 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:26:05 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:26:05 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:26:08 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:26:08 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:26:11 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:26:11 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:26:14 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:26:14 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:26:17 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:26:17 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:26:20 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:26:20 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:26:23 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:26:23 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:26:25 Node 1: Accepted connection from [::1]:61118
+2026/01/26 23:26:25 Node 1: Set called - Bucket: users, Key: 1
+2026/01/26 23:26:25 Successfully replicated set to node 2
+2026/01/26 23:26:25 Successfully replicated set to node 3
+2026/01/26 23:26:26 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:26:26 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:26:29 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:26:29 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:26:31 Node 1: Accepted connection from [::1]:61125
+2026/01/26 23:26:31 Node 1: Get called - Bucket: users, Key: 1
+2026/01/26 23:26:32 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:26:32 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:26:35 Node 1: Heartbeat sent successfully to Node 3
+2026/01/26 23:26:35 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:26:38 Node 1: Heartbeat sent successfully to Node 2
+2026/01/26 23:26:38 Node 1: Heartbeat sent successfully to Node 3

@@ -1,0 +1,1 @@
+taskkill /f /im go.exe; taskkill /f /im server.exe; taskkill /f /im metadata.exe

@@ -1,0 +1,1812 @@
+2026/01/26 21:31:45 Node 3: Starting as BACKUP on port 8003
+2026/01/26 21:31:45 Node 3: Server started successfully on port 8003
+2026/01/26 21:35:03 Node 3: Accepted connection from [::1]:57807
+2026/01/26 21:35:03 Node 3: Replication - set users:name
+2026/01/26 22:09:21 Node 3: Accepted connection from [::1]:58254
+2026/01/26 22:09:30 Node 3: Accepted connection from [::1]:58258
+2026/01/26 22:09:34 Node 3: Accepted connection from [::1]:58264
+2026/01/26 22:09:36 Node 3: Accepted connection from [::1]:58270
+2026/01/26 22:12:05 Node 3: Accepted connection from [::1]:58299
+2026/01/26 22:12:08 Node 3: Accepted connection from [::1]:58303
+2026/01/26 22:12:11 Node 3: Accepted connection from [::1]:58306
+2026/01/26 22:12:14 Node 3: Accepted connection from [::1]:58309
+2026/01/26 22:12:17 Node 3: Accepted connection from [::1]:58311
+2026/01/26 22:12:20 Node 3: Accepted connection from [::1]:58313
+2026/01/26 22:12:23 Node 3: Accepted connection from [::1]:58315
+2026/01/26 22:12:26 Node 3: Accepted connection from [::1]:58318
+2026/01/26 22:12:29 Node 3: Accepted connection from [::1]:58320
+2026/01/26 22:12:32 Node 3: Accepted connection from [::1]:58322
+2026/01/26 22:12:35 Node 3: Accepted connection from [::1]:58323
+2026/01/26 22:12:38 Node 3: Accepted connection from [::1]:58326
+2026/01/26 22:12:41 Node 3: Accepted connection from [::1]:58327
+2026/01/26 22:12:44 Node 3: Accepted connection from [::1]:58331
+2026/01/26 22:12:47 Node 3: Accepted connection from [::1]:58333
+2026/01/26 22:12:50 Node 3: Accepted connection from [::1]:58336
+2026/01/26 22:12:53 Node 3: Accepted connection from [::1]:58338
+2026/01/26 22:12:56 Node 3: Accepted connection from [::1]:58341
+2026/01/26 22:12:59 Node 3: Accepted connection from [::1]:58343
+2026/01/26 22:13:16 Node 3: Starting as BACKUP on port 8003
+2026/01/26 22:13:16 Failed to listen on port:listen tcp :8003: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/26 22:13:17 Node 3: Accepted connection from [::1]:58352
+2026/01/26 22:13:20 Node 3: Accepted connection from [::1]:58355
+2026/01/26 22:13:23 Node 3: Accepted connection from [::1]:58357
+2026/01/26 22:13:26 Node 3: Accepted connection from [::1]:58359
+2026/01/26 22:13:29 Node 3: Accepted connection from [::1]:58361
+2026/01/26 22:13:32 Node 3: Accepted connection from [::1]:58362
+2026/01/26 22:13:35 Node 3: Accepted connection from [::1]:58365
+2026/01/26 22:13:38 Node 3: Accepted connection from [::1]:58368
+2026/01/26 22:13:41 Node 3: Accepted connection from [::1]:58370
+2026/01/26 22:13:44 Node 3: Accepted connection from [::1]:58373
+2026/01/26 22:13:47 Node 3: Accepted connection from [::1]:58375
+2026/01/26 22:13:50 Node 3: Accepted connection from [::1]:58377
+2026/01/26 22:13:53 Node 3: Accepted connection from [::1]:58378
+2026/01/26 22:13:53 Node 3: Accepted connection from [::1]:58382
+2026/01/26 22:13:53 Node 3: Replication - set users:1
+2026/01/26 22:13:56 Node 3: Accepted connection from [::1]:58385
+2026/01/26 22:13:59 Node 3: Accepted connection from [::1]:58387
+2026/01/26 22:14:02 Node 3: Accepted connection from [::1]:58390
+2026/01/26 22:14:03 Node 3: Accepted connection from [::1]:58392
+2026/01/26 22:14:03 Node 3: Get called - Bucket: users, Key: 1
+2026/01/26 22:14:05 Node 3: Accepted connection from [::1]:58394
+2026/01/26 22:14:08 Node 3: Accepted connection from [::1]:58396
+2026/01/26 22:14:11 Node 3: Accepted connection from [::1]:58399
+2026/01/26 22:14:14 Node 3: Accepted connection from [::1]:58402
+2026/01/26 22:14:17 Node 3: Accepted connection from [::1]:58405
+2026/01/26 22:14:19 Node 3: Accepted connection from [::1]:58408
+2026/01/26 22:14:19 Node 3: Replication - set users:1
+2026/01/26 22:14:20 Node 3: Accepted connection from [::1]:58410
+2026/01/26 22:14:23 Node 3: Accepted connection from [::1]:58414
+2026/01/26 22:14:23 Node 3: Accepted connection from [::1]:58415
+2026/01/26 22:14:23 Node 3: Get called - Bucket: users, Key: 1
+2026/01/26 22:14:26 Node 3: Accepted connection from [::1]:58418
+2026/01/26 22:14:29 Node 3: Accepted connection from [::1]:58420
+2026/01/26 22:14:32 Node 3: Accepted connection from [::1]:58421
+2026/01/26 22:14:35 Node 3: Accepted connection from [::1]:58424
+2026/01/26 22:14:38 Node 3: Accepted connection from [::1]:58426
+2026/01/26 22:14:41 Node 3: Accepted connection from [::1]:58428
+2026/01/26 22:14:44 Node 3: Accepted connection from [::1]:58431
+2026/01/26 22:14:47 Node 3: Accepted connection from [::1]:58433
+2026/01/26 22:14:50 Node 3: Accepted connection from [::1]:58435
+2026/01/26 22:14:53 Node 3: Accepted connection from [::1]:58439
+2026/01/26 22:14:56 Node 3: Accepted connection from [::1]:58441
+2026/01/26 22:14:59 Node 3: Accepted connection from [::1]:58445
+2026/01/26 22:15:01 Node 3: Accepted connection from [::1]:58449
+2026/01/26 22:15:01 Node 3: Replication - set users:1
+2026/01/26 22:15:02 Node 3: Accepted connection from [::1]:58451
+2026/01/26 22:15:05 Node 3: Accepted connection from [::1]:58453
+2026/01/26 22:15:08 Node 3: Accepted connection from [::1]:58455
+2026/01/26 22:15:11 Node 3: Accepted connection from [::1]:58457
+2026/01/26 22:15:14 Node 3: Accepted connection from [::1]:58460
+2026/01/26 22:15:17 Node 3: Accepted connection from [::1]:58462
+2026/01/26 22:15:20 Node 3: Accepted connection from [::1]:58464
+2026/01/26 22:15:23 Node 3: Accepted connection from [::1]:58466
+2026/01/26 22:15:26 Node 3: Accepted connection from [::1]:58468
+2026/01/26 22:15:29 Node 3: Accepted connection from [::1]:58469
+2026/01/26 22:15:29 Node 3: Accepted connection from [::1]:58473
+2026/01/26 22:15:29 Node 3: Replication - set users:1
+2026/01/26 22:15:32 Node 3: Accepted connection from [::1]:58477
+2026/01/26 22:15:35 Node 3: Accepted connection from [::1]:58480
+2026/01/26 22:15:38 Node 3: Accepted connection from [::1]:58482
+2026/01/26 22:15:41 Node 3: Accepted connection from [::1]:58483
+2026/01/26 22:15:44 Node 3: Accepted connection from [::1]:58487
+2026/01/26 22:15:47 Node 3: Accepted connection from [::1]:58490
+2026/01/26 22:15:50 Node 3: Accepted connection from [::1]:58493
+2026/01/26 22:15:53 Node 3: Accepted connection from [::1]:58495
+2026/01/26 22:15:56 Node 3: Accepted connection from [::1]:58497
+2026/01/26 22:15:59 Node 3: Accepted connection from [::1]:58500
+2026/01/26 22:16:02 Node 3: Accepted connection from [::1]:58505
+2026/01/26 22:16:05 Node 3: Accepted connection from [::1]:58506
+2026/01/26 22:16:08 Node 3: Accepted connection from [::1]:58510
+2026/01/26 22:16:11 Node 3: Accepted connection from [::1]:58512
+2026/01/26 22:16:11 Node 3: Accepted connection from [::1]:58515
+2026/01/26 22:16:11 Node 3: Replication - set users:1
+2026/01/26 22:16:14 Node 3: Accepted connection from [::1]:58519
+2026/01/26 22:16:17 Node 3: Accepted connection from [::1]:58520
+2026/01/26 22:16:20 Node 3: Accepted connection from [::1]:58523
+2026/01/26 22:16:23 Node 3: Accepted connection from [::1]:58524
+2026/01/26 22:16:26 Node 3: Accepted connection from [::1]:58527
+2026/01/26 22:16:29 Node 3: Accepted connection from [::1]:58528
+2026/01/26 22:16:32 Node 3: Accepted connection from [::1]:58531
+2026/01/26 22:16:35 Node 3: Accepted connection from [::1]:58533
+2026/01/26 22:16:38 Node 3: Accepted connection from [::1]:58535
+2026/01/26 22:16:41 Node 3: Accepted connection from [::1]:58537
+2026/01/26 22:16:44 Node 3: Accepted connection from [::1]:58539
+2026/01/26 22:16:47 Node 3: Accepted connection from [::1]:58542
+2026/01/26 22:16:50 Node 3: Accepted connection from [::1]:58543
+2026/01/26 22:16:53 Node 3: Accepted connection from [::1]:58546
+2026/01/26 22:16:56 Node 3: Accepted connection from [::1]:58548
+2026/01/26 22:16:59 Node 3: Accepted connection from [::1]:58550
+2026/01/26 22:17:02 Node 3: Accepted connection from [::1]:58551
+2026/01/26 22:17:05 Node 3: Accepted connection from [::1]:58554
+2026/01/26 22:17:08 Node 3: Accepted connection from [::1]:58558
+2026/01/26 22:17:11 Node 3: Accepted connection from [::1]:58560
+2026/01/26 22:17:14 Node 3: Accepted connection from [::1]:58563
+2026/01/26 22:17:17 Node 3: Accepted connection from [::1]:58564
+2026/01/26 22:17:20 Node 3: Accepted connection from [::1]:58567
+2026/01/26 22:17:23 Node 3: Accepted connection from [::1]:58568
+2026/01/26 22:17:26 Node 3: Accepted connection from [::1]:58571
+2026/01/26 22:17:29 Node 3: Accepted connection from [::1]:58573
+2026/01/26 22:17:32 Node 3: Accepted connection from [::1]:58575
+2026/01/26 22:17:35 Node 3: Accepted connection from [::1]:58577
+2026/01/26 22:17:38 Node 3: Accepted connection from [::1]:58579
+2026/01/26 22:17:41 Node 3: Accepted connection from [::1]:58580
+2026/01/26 22:17:44 Node 3: Accepted connection from [::1]:58584
+2026/01/26 22:17:47 Node 3: Accepted connection from [::1]:58586
+2026/01/26 22:17:50 Node 3: Accepted connection from [::1]:58587
+2026/01/26 22:17:53 Node 3: Accepted connection from [::1]:58591
+2026/01/26 22:17:56 Node 3: Accepted connection from [::1]:58593
+2026/01/26 22:17:59 Node 3: Accepted connection from [::1]:58595
+2026/01/26 22:18:02 Node 3: Accepted connection from [::1]:58598
+2026/01/26 22:18:05 Node 3: Accepted connection from [::1]:58601
+2026/01/26 22:18:08 Node 3: Accepted connection from [::1]:58603
+2026/01/26 22:18:11 Node 3: Accepted connection from [::1]:58604
+2026/01/26 22:18:14 Node 3: Accepted connection from [::1]:58608
+2026/01/26 22:18:17 Node 3: Accepted connection from [::1]:58609
+2026/01/26 22:18:20 Node 3: Accepted connection from [::1]:58612
+2026/01/26 22:18:23 Node 3: Accepted connection from [::1]:58616
+2026/01/26 22:18:26 Node 3: Accepted connection from [::1]:58619
+2026/01/26 22:18:29 Node 3: Accepted connection from [::1]:58621
+2026/01/26 22:18:32 Node 3: Accepted connection from [::1]:58623
+2026/01/26 22:18:35 Node 3: Accepted connection from [::1]:58625
+2026/01/26 22:18:38 Node 3: Accepted connection from [::1]:58627
+2026/01/26 22:18:41 Node 3: Accepted connection from [::1]:58629
+2026/01/26 22:18:44 Node 3: Accepted connection from [::1]:58631
+2026/01/26 22:18:47 Node 3: Accepted connection from [::1]:58633
+2026/01/26 22:18:50 Node 3: Accepted connection from [::1]:58636
+2026/01/26 22:18:53 Node 3: Accepted connection from [::1]:58638
+2026/01/26 22:18:56 Node 3: Accepted connection from [::1]:58640
+2026/01/26 22:18:59 Node 3: Accepted connection from [::1]:58642
+2026/01/26 22:19:02 Node 3: Accepted connection from [::1]:58644
+2026/01/26 22:19:05 Node 3: Accepted connection from [::1]:58645
+2026/01/26 22:19:08 Node 3: Accepted connection from [::1]:58650
+2026/01/26 22:19:11 Node 3: Accepted connection from [::1]:58651
+2026/01/26 22:19:14 Node 3: Accepted connection from [::1]:58655
+2026/01/26 22:19:17 Node 3: Accepted connection from [::1]:58657
+2026/01/26 22:19:20 Node 3: Accepted connection from [::1]:58659
+2026/01/26 22:19:23 Node 3: Accepted connection from [::1]:58660
+2026/01/26 22:19:26 Node 3: Accepted connection from [::1]:58663
+2026/01/26 22:19:29 Node 3: Accepted connection from [::1]:58665
+2026/01/26 22:19:32 Node 3: Accepted connection from [::1]:58667
+2026/01/26 22:19:35 Node 3: Accepted connection from [::1]:58669
+2026/01/26 22:19:38 Node 3: Accepted connection from [::1]:58671
+2026/01/26 22:19:41 Node 3: Accepted connection from [::1]:58672
+2026/01/26 22:19:44 Node 3: Accepted connection from [::1]:58676
+2026/01/26 22:19:47 Node 3: Accepted connection from [::1]:58678
+2026/01/26 22:19:50 Node 3: Accepted connection from [::1]:58680
+2026/01/26 22:19:53 Node 3: Accepted connection from [::1]:58682
+2026/01/26 22:19:56 Node 3: Accepted connection from [::1]:58685
+2026/01/26 22:19:59 Node 3: Accepted connection from [::1]:58691
+2026/01/26 22:20:02 Node 3: Accepted connection from [::1]:58695
+2026/01/26 22:20:05 Node 3: Accepted connection from [::1]:58697
+2026/01/26 22:20:08 Node 3: Accepted connection from [::1]:58699
+2026/01/26 22:20:11 Node 3: Accepted connection from [::1]:58701
+2026/01/26 22:20:14 Node 3: Accepted connection from [::1]:58704
+2026/01/26 22:20:17 Node 3: Accepted connection from [::1]:58706
+2026/01/26 22:20:20 Node 3: Accepted connection from [::1]:58708
+2026/01/26 22:20:23 Node 3: Accepted connection from [::1]:58710
+2026/01/26 22:20:26 Node 3: Accepted connection from [::1]:58711
+2026/01/26 22:20:29 Node 3: Accepted connection from [::1]:58714
+2026/01/26 22:20:32 Node 3: Accepted connection from [::1]:58717
+2026/01/26 22:20:35 Node 3: Accepted connection from [::1]:58719
+2026/01/26 22:20:38 Node 3: Accepted connection from [::1]:58722
+2026/01/26 22:20:41 Node 3: Accepted connection from [::1]:58724
+2026/01/26 22:20:44 Node 3: Accepted connection from [::1]:58727
+2026/01/26 22:20:47 Node 3: Accepted connection from [::1]:58732
+2026/01/26 22:20:50 Node 3: Accepted connection from [::1]:58736
+2026/01/26 22:20:53 Node 3: Accepted connection from [::1]:58738
+2026/01/26 22:20:56 Node 3: Accepted connection from [::1]:58739
+2026/01/26 22:20:59 Node 3: Accepted connection from [::1]:58742
+2026/01/26 22:21:02 Node 3: Accepted connection from [::1]:58744
+2026/01/26 22:21:05 Node 3: Accepted connection from [::1]:58746
+2026/01/26 22:21:08 Node 3: Accepted connection from [::1]:58747
+2026/01/26 22:21:11 Node 3: Accepted connection from [::1]:58750
+2026/01/26 22:21:14 Node 3: Accepted connection from [::1]:58753
+2026/01/26 22:21:17 Node 3: Accepted connection from [::1]:58755
+2026/01/26 22:21:20 Node 3: Accepted connection from [::1]:58757
+2026/01/26 22:21:23 Node 3: Accepted connection from [::1]:58759
+2026/01/26 22:21:26 Node 3: Accepted connection from [::1]:58761
+2026/01/26 22:21:29 Node 3: Accepted connection from [::1]:58762
+2026/01/26 22:21:32 Node 3: Accepted connection from [::1]:58765
+2026/01/26 22:21:35 Node 3: Accepted connection from [::1]:58767
+2026/01/26 22:21:38 Node 3: Accepted connection from [::1]:58768
+2026/01/26 22:21:41 Node 3: Accepted connection from [::1]:58771
+2026/01/26 22:21:44 Node 3: Accepted connection from [::1]:58775
+2026/01/26 22:21:47 Node 3: Accepted connection from [::1]:58777
+2026/01/26 22:21:50 Node 3: Accepted connection from [::1]:58780
+2026/01/26 22:21:53 Node 3: Accepted connection from [::1]:58782
+2026/01/26 22:21:56 Node 3: Accepted connection from [::1]:58784
+2026/01/26 22:21:59 Node 3: Accepted connection from [::1]:58786
+2026/01/26 22:22:02 Node 3: Accepted connection from [::1]:58787
+2026/01/26 22:22:05 Node 3: Accepted connection from [::1]:58790
+2026/01/26 22:22:08 Node 3: Accepted connection from [::1]:58792
+2026/01/26 22:22:11 Node 3: Accepted connection from [::1]:58793
+2026/01/26 22:22:14 Node 3: Accepted connection from [::1]:58797
+2026/01/26 22:22:17 Node 3: Accepted connection from [::1]:58798
+2026/01/26 22:22:20 Node 3: Accepted connection from [::1]:58800
+2026/01/26 22:22:23 Node 3: Accepted connection from [::1]:58802
+2026/01/26 22:22:26 Node 3: Accepted connection from [::1]:58805
+2026/01/26 22:22:29 Node 3: Accepted connection from [::1]:58807
+2026/01/26 22:22:32 Node 3: Accepted connection from [::1]:58809
+2026/01/26 22:22:35 Node 3: Accepted connection from [::1]:58810
+2026/01/26 22:22:38 Node 3: Accepted connection from [::1]:58813
+2026/01/26 22:22:41 Node 3: Accepted connection from [::1]:58815
+2026/01/26 22:22:44 Node 3: Accepted connection from [::1]:58819
+2026/01/26 22:22:47 Node 3: Accepted connection from [::1]:58821
+2026/01/26 22:22:50 Node 3: Accepted connection from [::1]:58823
+2026/01/26 22:22:53 Node 3: Accepted connection from [::1]:58825
+2026/01/26 22:22:56 Node 3: Accepted connection from [::1]:58827
+2026/01/26 22:22:59 Node 3: Accepted connection from [::1]:58830
+2026/01/26 22:23:02 Node 3: Accepted connection from [::1]:58832
+2026/01/26 22:23:05 Node 3: Accepted connection from [::1]:58834
+2026/01/26 22:23:08 Node 3: Accepted connection from [::1]:58837
+2026/01/26 22:23:11 Node 3: Accepted connection from [::1]:58838
+2026/01/26 22:23:14 Node 3: Accepted connection from [::1]:58844
+2026/01/26 22:23:17 Node 3: Accepted connection from [::1]:58846
+2026/01/26 22:23:20 Node 3: Accepted connection from [::1]:58847
+2026/01/26 22:23:23 Node 3: Accepted connection from [::1]:58850
+2026/01/26 22:23:26 Node 3: Accepted connection from [::1]:58851
+2026/01/26 22:23:29 Node 3: Accepted connection from [::1]:58854
+2026/01/26 22:23:32 Node 3: Accepted connection from [::1]:58855
+2026/01/26 22:23:35 Node 3: Accepted connection from [::1]:58858
+2026/01/26 22:23:38 Node 3: Accepted connection from [::1]:58859
+2026/01/26 22:23:41 Node 3: Accepted connection from [::1]:58864
+2026/01/26 22:23:44 Node 3: Accepted connection from [::1]:58867
+2026/01/26 22:23:47 Node 3: Accepted connection from [::1]:58868
+2026/01/26 22:23:50 Node 3: Accepted connection from [::1]:58871
+2026/01/26 22:23:53 Node 3: Accepted connection from [::1]:58873
+2026/01/26 22:23:56 Node 3: Accepted connection from [::1]:58875
+2026/01/26 22:23:59 Node 3: Accepted connection from [::1]:58877
+2026/01/26 22:24:02 Node 3: Accepted connection from [::1]:58879
+2026/01/26 22:24:05 Node 3: Accepted connection from [::1]:58881
+2026/01/26 22:24:08 Node 3: Accepted connection from [::1]:58883
+2026/01/26 22:24:11 Node 3: Accepted connection from [::1]:58886
+2026/01/26 22:24:14 Node 3: Accepted connection from [::1]:58890
+2026/01/26 22:24:17 Node 3: Accepted connection from [::1]:58892
+2026/01/26 22:24:20 Node 3: Accepted connection from [::1]:58894
+2026/01/26 22:24:23 Node 3: Accepted connection from [::1]:58896
+2026/01/26 22:24:26 Node 3: Accepted connection from [::1]:58898
+2026/01/26 22:24:29 Node 3: Accepted connection from [::1]:58901
+2026/01/26 22:24:32 Node 3: Accepted connection from [::1]:58903
+2026/01/26 22:24:35 Node 3: Accepted connection from [::1]:58905
+2026/01/26 22:24:38 Node 3: Accepted connection from [::1]:58907
+2026/01/26 22:24:41 Node 3: Accepted connection from [::1]:58909
+2026/01/26 22:24:44 Node 3: Accepted connection from [::1]:58914
+2026/01/26 22:24:47 Node 3: Accepted connection from [::1]:58915
+2026/01/26 22:24:50 Node 3: Accepted connection from [::1]:58917
+2026/01/26 22:24:53 Node 3: Accepted connection from [::1]:58921
+2026/01/26 22:24:56 Node 3: Accepted connection from [::1]:58923
+2026/01/26 22:24:59 Node 3: Accepted connection from [::1]:58927
+2026/01/26 22:25:02 Node 3: Accepted connection from [::1]:58930
+2026/01/26 22:25:05 Node 3: Accepted connection from [::1]:58931
+2026/01/26 22:25:08 Node 3: Accepted connection from [::1]:58934
+2026/01/26 22:25:11 Node 3: Accepted connection from [::1]:58936
+2026/01/26 22:25:14 Node 3: Accepted connection from [::1]:58939
+2026/01/26 22:25:17 Node 3: Accepted connection from [::1]:58942
+2026/01/26 22:25:20 Node 3: Accepted connection from [::1]:58946
+2026/01/26 22:25:23 Node 3: Accepted connection from [::1]:58948
+2026/01/26 22:25:26 Node 3: Accepted connection from [::1]:58950
+2026/01/26 22:25:29 Node 3: Accepted connection from [::1]:58955
+2026/01/26 22:25:32 Node 3: Accepted connection from [::1]:58956
+2026/01/26 22:25:35 Node 3: Accepted connection from [::1]:58960
+2026/01/26 22:25:38 Node 3: Accepted connection from [::1]:58962
+2026/01/26 22:25:41 Node 3: Accepted connection from [::1]:58964
+2026/01/26 22:25:44 Node 3: Accepted connection from [::1]:58967
+2026/01/26 22:25:47 Node 3: Accepted connection from [::1]:58972
+2026/01/26 22:25:50 Node 3: Accepted connection from [::1]:58974
+2026/01/26 22:25:53 Node 3: Accepted connection from [::1]:58976
+2026/01/26 22:25:56 Node 3: Accepted connection from [::1]:58978
+2026/01/26 22:25:59 Node 3: Accepted connection from [::1]:58979
+2026/01/26 22:26:02 Node 3: Accepted connection from [::1]:58983
+2026/01/26 22:26:05 Node 3: Accepted connection from [::1]:58986
+2026/01/26 22:26:08 Node 3: Accepted connection from [::1]:58988
+2026/01/26 22:26:11 Node 3: Accepted connection from [::1]:58991
+2026/01/26 22:26:14 Node 3: Accepted connection from [::1]:58994
+2026/01/26 22:26:17 Node 3: Accepted connection from [::1]:58997
+2026/01/26 22:26:20 Node 3: Accepted connection from [::1]:58999
+2026/01/26 22:26:23 Node 3: Accepted connection from [::1]:59002
+2026/01/26 22:26:26 Node 3: Accepted connection from [::1]:59004
+2026/01/26 22:26:29 Node 3: Accepted connection from [::1]:59006
+2026/01/26 22:26:32 Node 3: Accepted connection from [::1]:59008
+2026/01/26 22:26:35 Node 3: Accepted connection from [::1]:59010
+2026/01/26 22:26:38 Node 3: Accepted connection from [::1]:59012
+2026/01/26 22:26:41 Node 3: Accepted connection from [::1]:59014
+2026/01/26 22:26:44 Node 3: Accepted connection from [::1]:59017
+2026/01/26 22:26:47 Node 3: Accepted connection from [::1]:59020
+2026/01/26 22:26:50 Node 3: Accepted connection from [::1]:59024
+2026/01/26 22:26:53 Node 3: Accepted connection from [::1]:59027
+2026/01/26 22:26:56 Node 3: Accepted connection from [::1]:59030
+2026/01/26 22:26:59 Node 3: Accepted connection from [::1]:59031
+2026/01/26 22:27:02 Node 3: Accepted connection from [::1]:59034
+2026/01/26 22:27:05 Node 3: Accepted connection from [::1]:59037
+2026/01/26 22:27:08 Node 3: Accepted connection from [::1]:59041
+2026/01/26 22:27:11 Node 3: Accepted connection from [::1]:59043
+2026/01/26 22:27:14 Node 3: Accepted connection from [::1]:59047
+2026/01/26 22:27:17 Node 3: Accepted connection from [::1]:59049
+2026/01/26 22:27:20 Node 3: Accepted connection from [::1]:59051
+2026/01/26 22:27:23 Node 3: Accepted connection from [::1]:59054
+2026/01/26 22:27:26 Node 3: Accepted connection from [::1]:59056
+2026/01/26 22:27:29 Node 3: Accepted connection from [::1]:59058
+2026/01/26 22:27:32 Node 3: Accepted connection from [::1]:59060
+2026/01/26 22:27:35 Node 3: Accepted connection from [::1]:59063
+2026/01/26 22:27:38 Node 3: Accepted connection from [::1]:59065
+2026/01/26 22:27:41 Node 3: Accepted connection from [::1]:59067
+2026/01/26 22:27:44 Node 3: Accepted connection from [::1]:59070
+2026/01/26 22:27:47 Node 3: Accepted connection from [::1]:59073
+2026/01/26 22:27:50 Node 3: Accepted connection from [::1]:59076
+2026/01/26 22:27:53 Node 3: Accepted connection from [::1]:59078
+2026/01/26 22:27:56 Node 3: Accepted connection from [::1]:59080
+2026/01/26 22:27:59 Node 3: Accepted connection from [::1]:59083
+2026/01/26 22:28:02 Node 3: Accepted connection from [::1]:59085
+2026/01/26 22:28:05 Node 3: Accepted connection from [::1]:59087
+2026/01/26 22:28:08 Node 3: Accepted connection from [::1]:59089
+2026/01/26 22:28:11 Node 3: Accepted connection from [::1]:59091
+2026/01/26 22:28:14 Node 3: Accepted connection from [::1]:59094
+2026/01/26 22:28:17 Node 3: Accepted connection from [::1]:59095
+2026/01/26 22:28:20 Node 3: Accepted connection from [::1]:59097
+2026/01/26 22:28:23 Node 3: Accepted connection from [::1]:59101
+2026/01/26 22:28:26 Node 3: Accepted connection from [::1]:59104
+2026/01/26 22:28:29 Node 3: Accepted connection from [::1]:59106
+2026/01/26 22:28:32 Node 3: Accepted connection from [::1]:59107
+2026/01/26 22:28:35 Node 3: Accepted connection from [::1]:59110
+2026/01/26 22:28:38 Node 3: Accepted connection from [::1]:59116
+2026/01/26 22:28:41 Node 3: Accepted connection from [::1]:59118
+2026/01/26 22:28:44 Node 3: Accepted connection from [::1]:59121
+2026/01/26 22:28:47 Node 3: Accepted connection from [::1]:59125
+2026/01/26 22:28:49 Node 3: Starting as BACKUP on port 8003
+2026/01/26 22:28:49 Failed to listen on port:listen tcp :8003: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/26 22:28:50 Node 3: Accepted connection from [::1]:59131
+2026/01/26 22:28:53 Node 3: Accepted connection from [::1]:59134
+2026/01/26 22:28:56 Node 3: Accepted connection from [::1]:59136
+2026/01/26 22:28:59 Node 3: Accepted connection from [::1]:59138
+2026/01/26 22:29:02 Node 3: Accepted connection from [::1]:59140
+2026/01/26 22:29:05 Node 3: Accepted connection from [::1]:59142
+2026/01/26 22:29:08 Node 3: Accepted connection from [::1]:59144
+2026/01/26 22:29:11 Node 3: Accepted connection from [::1]:59145
+2026/01/26 22:29:14 Node 3: Accepted connection from [::1]:59149
+2026/01/26 22:29:17 Node 3: Accepted connection from [::1]:59152
+2026/01/26 22:29:20 Node 3: Accepted connection from [::1]:59153
+2026/01/26 22:29:23 Node 3: Accepted connection from [::1]:59158
+2026/01/26 22:29:26 Node 3: Accepted connection from [::1]:59160
+2026/01/26 22:29:29 Node 3: Accepted connection from [::1]:59162
+2026/01/26 22:29:32 Node 3: Accepted connection from [::1]:59164
+2026/01/26 22:29:35 Node 3: Accepted connection from [::1]:59165
+2026/01/26 22:29:38 Node 3: Accepted connection from [::1]:59167
+2026/01/26 22:29:41 Node 3: Accepted connection from [::1]:59169
+2026/01/26 22:29:44 Node 3: Accepted connection from [::1]:59173
+2026/01/26 22:29:47 Node 3: Accepted connection from [::1]:59174
+2026/01/26 22:29:50 Node 3: Accepted connection from [::1]:59178
+2026/01/26 22:29:53 Node 3: Accepted connection from [::1]:59180
+2026/01/26 22:29:56 Node 3: Accepted connection from [::1]:59183
+2026/01/26 22:29:59 Node 3: Accepted connection from [::1]:59184
+2026/01/26 22:30:02 Node 3: Accepted connection from [::1]:59187
+2026/01/26 22:30:05 Node 3: Accepted connection from [::1]:59190
+2026/01/26 22:30:08 Node 3: Accepted connection from [::1]:59192
+2026/01/26 22:30:11 Node 3: Accepted connection from [::1]:59195
+2026/01/26 22:30:14 Node 3: Accepted connection from [::1]:59199
+2026/01/26 22:30:14 Node 3: Replication - set users:1
+2026/01/26 22:30:14 Node 3: Accepted connection from [::1]:59201
+2026/01/26 22:30:17 Node 3: Accepted connection from [::1]:59204
+2026/01/26 22:30:20 Node 3: Accepted connection from [::1]:59206
+2026/01/26 22:30:23 Node 3: Accepted connection from [::1]:59210
+2026/01/26 22:30:26 Node 3: Accepted connection from [::1]:59211
+2026/01/26 22:30:29 Node 3: Accepted connection from [::1]:59214
+2026/01/26 22:30:32 Node 3: Accepted connection from [::1]:59217
+2026/01/26 22:30:35 Node 3: Accepted connection from [::1]:59219
+2026/01/26 22:30:38 Node 3: Accepted connection from [::1]:59221
+2026/01/26 22:30:41 Node 3: Accepted connection from [::1]:59223
+2026/01/26 22:30:44 Node 3: Accepted connection from [::1]:59226
+2026/01/26 22:30:47 Node 3: Accepted connection from [::1]:59232
+2026/01/26 22:30:50 Node 3: Accepted connection from [::1]:59233
+2026/01/26 22:30:53 Node 3: Accepted connection from [::1]:59235
+2026/01/26 22:30:53 Node 3: Get called - Bucket: users, Key: 1
+2026/01/26 22:30:53 Node 3: Accepted connection from [::1]:59236
+2026/01/26 22:30:54 Node 3: Accepted connection from [::1]:59240
+2026/01/26 22:30:54 Node 3: Get called - Bucket: users, Key: 1
+2026/01/26 22:30:56 Node 3: Accepted connection from [::1]:59243
+2026/01/26 22:30:59 Node 3: Accepted connection from [::1]:59246
+2026/01/26 22:31:02 Node 3: Accepted connection from [::1]:59248
+2026/01/26 22:31:05 Node 3: Accepted connection from [::1]:59251
+2026/01/26 22:31:08 Node 3: Accepted connection from [::1]:59252
+2026/01/26 22:31:11 Node 3: Accepted connection from [::1]:59254
+2026/01/26 22:31:14 Node 3: Accepted connection from [::1]:59258
+2026/01/26 22:31:17 Node 3: Accepted connection from [::1]:59260
+2026/01/26 22:31:19 Node 3: Accepted connection from [::1]:59263
+2026/01/26 22:31:19 Node 3: Get called - Bucket: users, Key: 1
+2026/01/26 22:31:20 Node 3: Accepted connection from [::1]:59264
+2026/01/26 22:31:23 Node 3: Accepted connection from [::1]:59268
+2026/01/26 22:31:26 Node 3: Accepted connection from [::1]:59271
+2026/01/26 22:31:29 Node 3: Accepted connection from [::1]:59272
+2026/01/26 22:31:32 Node 3: Accepted connection from [::1]:59275
+2026/01/26 22:31:35 Node 3: Accepted connection from [::1]:59277
+2026/01/26 22:31:38 Node 3: Accepted connection from [::1]:59279
+2026/01/26 22:31:41 Node 3: Accepted connection from [::1]:59281
+2026/01/26 22:31:44 Node 3: Accepted connection from [::1]:59284
+2026/01/26 22:31:47 Node 3: Accepted connection from [::1]:59292
+2026/01/26 22:31:50 Node 3: Accepted connection from [::1]:59294
+2026/01/26 22:31:53 Node 3: Accepted connection from [::1]:59297
+2026/01/26 22:31:56 Node 3: Accepted connection from [::1]:59299
+2026/01/26 22:31:59 Node 3: Accepted connection from [::1]:59301
+2026/01/26 22:32:02 Node 3: Accepted connection from [::1]:59303
+2026/01/26 22:32:04 Node 3: Accepted connection from [::1]:59306
+2026/01/26 22:32:04 Node 3: Replication - set users:1
+2026/01/26 22:32:05 Node 3: Accepted connection from [::1]:59309
+2026/01/26 22:32:08 Node 3: Accepted connection from [::1]:59311
+2026/01/26 22:32:11 Node 3: Accepted connection from [::1]:59313
+2026/01/26 22:32:14 Node 3: Accepted connection from [::1]:59315
+2026/01/26 22:32:17 Node 3: Accepted connection from [::1]:59318
+2026/01/26 22:32:20 Node 3: Accepted connection from [::1]:59320
+2026/01/26 22:32:23 Node 3: Accepted connection from [::1]:59322
+2026/01/26 22:32:26 Node 3: Accepted connection from [::1]:59324
+2026/01/26 22:32:29 Node 3: Accepted connection from [::1]:59326
+2026/01/26 22:32:32 Node 3: Accepted connection from [::1]:59327
+2026/01/26 22:32:41 Node 3: Accepted connection from [::1]:59332
+2026/01/26 22:32:43 Node 3: Accepted connection from [::1]:59339
+2026/01/26 22:32:45 Node 3: Accepted connection from [::1]:59345
+2026/01/26 22:32:48 Node 3: Accepted connection from [::1]:59355
+2026/01/26 22:32:48 Node 3: Get called - Bucket: users, Key: 1
+2026/01/26 22:32:51 Node 3: Accepted connection from [::1]:59359
+2026/01/26 22:32:51 Node 3: Get called - Bucket: users, Key: 1
+2026/01/26 22:34:01 Node 3: Accepted connection from [::1]:59374
+2026/01/26 22:34:03 Node 3: Accepted connection from [::1]:59380
+2026/01/26 22:44:12 Node 3: Starting as BACKUP on port 8003
+2026/01/26 22:44:12 Failed to listen on port:listen tcp :8003: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/26 22:44:17 Node 3: Accepted connection from [::1]:59537
+2026/01/26 22:44:21 Node 3: Accepted connection from [::1]:59540
+2026/01/26 22:44:25 Node 3: Accepted connection from [::1]:59543
+2026/01/26 22:44:29 Node 3: Accepted connection from [::1]:59545
+2026/01/26 22:44:33 Node 3: Accepted connection from [::1]:59551
+2026/01/26 22:44:34 Node 3: Starting as BACKUP on port 8003
+2026/01/26 22:44:34 Failed to listen on port:listen tcp :8003: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/26 22:44:37 Node 3: Accepted connection from [::1]:59555
+2026/01/26 22:44:41 Node 3: Accepted connection from [::1]:59556
+2026/01/26 22:44:45 Node 3: Accepted connection from [::1]:59560
+2026/01/26 22:44:49 Node 3: Accepted connection from [::1]:59566
+2026/01/26 22:44:51 Node 3: Starting as BACKUP on port 8003
+2026/01/26 22:44:51 Failed to listen on port:listen tcp :8003: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/26 22:44:53 Node 3: Accepted connection from [::1]:59575
+2026/01/26 22:44:57 Node 3: Accepted connection from [::1]:59577
+2026/01/26 22:45:01 Node 3: Accepted connection from [::1]:59580
+2026/01/26 22:45:05 Node 3: Accepted connection from [::1]:59583
+2026/01/26 22:45:09 Node 3: Accepted connection from [::1]:59586
+2026/01/26 22:45:13 Node 3: Accepted connection from [::1]:59589
+2026/01/26 22:45:17 Node 3: Accepted connection from [::1]:59591
+2026/01/26 22:45:21 Node 3: Accepted connection from [::1]:59593
+2026/01/26 22:45:25 Node 3: Accepted connection from [::1]:59596
+2026/01/26 22:45:29 Node 3: Accepted connection from [::1]:59597
+2026/01/26 22:45:33 Node 3: Accepted connection from [::1]:59601
+2026/01/26 22:45:37 Node 3: Accepted connection from [::1]:59603
+2026/01/26 22:45:41 Node 3: Accepted connection from [::1]:59605
+2026/01/26 22:45:45 Node 3: Accepted connection from [::1]:59608
+2026/01/26 22:45:49 Node 3: Accepted connection from [::1]:59612
+2026/01/26 22:45:53 Node 3: Accepted connection from [::1]:59615
+2026/01/26 22:45:57 Node 3: Accepted connection from [::1]:59617
+2026/01/26 22:46:01 Node 3: Accepted connection from [::1]:59618
+2026/01/26 22:46:05 Node 3: Accepted connection from [::1]:59620
+2026/01/26 22:46:09 Node 3: Accepted connection from [::1]:59623
+2026/01/26 22:46:13 Node 3: Accepted connection from [::1]:59627
+2026/01/26 22:46:17 Node 3: Accepted connection from [::1]:59629
+2026/01/26 22:46:21 Node 3: Accepted connection from [::1]:59632
+2026/01/26 22:46:25 Node 3: Accepted connection from [::1]:59635
+2026/01/26 22:46:29 Node 3: Accepted connection from [::1]:59637
+2026/01/26 22:46:33 Node 3: Accepted connection from [::1]:59639
+2026/01/26 22:46:37 Node 3: Accepted connection from [::1]:59641
+2026/01/26 22:46:41 Node 3: Accepted connection from [::1]:59643
+2026/01/26 22:46:45 Node 3: Accepted connection from [::1]:59646
+2026/01/26 22:46:49 Node 3: Accepted connection from [::1]:59648
+2026/01/26 22:46:53 Node 3: Accepted connection from [::1]:59651
+2026/01/26 22:46:57 Node 3: Accepted connection from [::1]:59653
+2026/01/26 22:46:59 Node 3: Accepted connection from [::1]:59656
+2026/01/26 22:46:59 Node 3: Replication - set users:1
+2026/01/26 22:47:01 Node 3: Accepted connection from [::1]:59660
+2026/01/26 22:47:05 Node 3: Accepted connection from [::1]:59662
+2026/01/26 22:47:09 Node 3: Accepted connection from [::1]:59666
+2026/01/26 22:47:13 Node 3: Accepted connection from [::1]:59668
+2026/01/26 22:53:38 Node 3: Starting as BACKUP on port 8003
+2026/01/26 22:53:38 Failed to listen on port:listen tcp :8003: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/26 22:53:39 Node 3: Accepted connection from [::1]:59733
+2026/01/26 22:53:43 Node 3: Accepted connection from [::1]:59736
+2026/01/26 22:53:47 Node 3: Accepted connection from [::1]:59742
+2026/01/26 22:53:47 Node 3: Starting as BACKUP on port 8003
+2026/01/26 22:53:47 Failed to listen on port:listen tcp :8003: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/26 22:53:51 Node 3: Accepted connection from [::1]:59750
+2026/01/26 22:53:55 Node 3: Accepted connection from [::1]:59752
+2026/01/26 22:53:59 Node 3: Accepted connection from [::1]:59754
+2026/01/26 22:54:03 Node 3: Accepted connection from [::1]:59757
+2026/01/26 22:54:07 Node 3: Accepted connection from [::1]:59758
+2026/01/26 22:54:11 Node 3: Accepted connection from [::1]:59761
+2026/01/26 22:54:15 Node 3: Accepted connection from [::1]:59764
+2026/01/26 22:54:19 Node 3: Accepted connection from [::1]:59766
+2026/01/26 22:54:23 Node 3: Accepted connection from [::1]:59768
+2026/01/26 22:54:27 Node 3: Accepted connection from [::1]:59770
+2026/01/26 22:54:31 Node 3: Accepted connection from [::1]:59772
+2026/01/26 22:54:35 Node 3: Accepted connection from [::1]:59774
+2026/01/26 22:54:39 Node 3: Accepted connection from [::1]:59777
+2026/01/26 22:54:42 Node 3: Accepted connection from [::1]:59780
+2026/01/26 22:54:42 Node 3: Replication - set users:1
+2026/01/26 22:54:43 Node 3: Accepted connection from [::1]:59782
+2026/01/26 22:54:47 Node 3: Accepted connection from [::1]:59786
+2026/01/26 22:54:51 Node 3: Accepted connection from [::1]:59788
+2026/01/26 22:54:55 Node 3: Accepted connection from [::1]:59792
+2026/01/26 22:54:59 Node 3: Accepted connection from [::1]:59795
+2026/01/26 22:55:03 Node 3: Accepted connection from [::1]:59797
+2026/01/26 23:00:14 Node 3: Starting as BACKUP on port 8003
+2026/01/26 23:00:14 Failed to listen on port:listen tcp :8003: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/26 23:00:22 Node 3: Accepted connection from [::1]:59899
+2026/01/26 23:00:26 Node 3: Accepted connection from [::1]:59901
+2026/01/26 23:00:30 Node 3: Accepted connection from [::1]:59904
+2026/01/26 23:00:34 Node 3: Accepted connection from [::1]:59906
+2026/01/26 23:00:38 Node 3: Accepted connection from [::1]:59908
+2026/01/26 23:00:42 Node 3: Accepted connection from [::1]:59910
+2026/01/26 23:00:46 Node 3: Accepted connection from [::1]:59915
+2026/01/26 23:00:50 Node 3: Accepted connection from [::1]:59919
+2026/01/26 23:00:54 Node 3: Accepted connection from [::1]:59921
+2026/01/26 23:00:58 Node 3: Accepted connection from [::1]:59923
+2026/01/26 23:01:02 Node 3: Accepted connection from [::1]:59925
+2026/01/26 23:01:06 Node 3: Accepted connection from [::1]:59927
+2026/01/26 23:01:10 Node 3: Accepted connection from [::1]:59930
+2026/01/26 23:01:14 Node 3: Accepted connection from [::1]:59934
+2026/01/26 23:01:18 Node 3: Accepted connection from [::1]:59935
+2026/01/26 23:01:22 Node 3: Accepted connection from [::1]:59937
+2026/01/26 23:01:26 Node 3: Accepted connection from [::1]:59940
+2026/01/26 23:01:30 Node 3: Accepted connection from [::1]:59942
+2026/01/26 23:01:34 Node 3: Accepted connection from [::1]:59944
+2026/01/26 23:01:38 Node 3: Accepted connection from [::1]:59946
+2026/01/26 23:01:42 Node 3: Accepted connection from [::1]:59948
+2026/01/26 23:01:46 Node 3: Accepted connection from [::1]:59951
+2026/01/26 23:01:50 Node 3: Accepted connection from [::1]:59952
+2026/01/26 23:01:54 Node 3: Accepted connection from [::1]:59954
+2026/01/26 23:01:58 Node 3: Accepted connection from [::1]:59957
+2026/01/26 23:02:02 Node 3: Accepted connection from [::1]:59960
+2026/01/26 23:02:06 Node 3: Accepted connection from [::1]:59962
+2026/01/26 23:02:10 Node 3: Accepted connection from [::1]:59965
+2026/01/26 23:02:14 Node 3: Accepted connection from [::1]:59968
+2026/01/26 23:02:18 Node 3: Accepted connection from [::1]:59970
+2026/01/26 23:02:22 Node 3: Accepted connection from [::1]:59972
+2026/01/26 23:02:26 Node 3: Accepted connection from [::1]:59975
+2026/01/26 23:02:30 Node 3: Accepted connection from [::1]:59977
+2026/01/26 23:02:34 Node 3: Accepted connection from [::1]:59979
+2026/01/26 23:02:38 Node 3: Accepted connection from [::1]:59981
+2026/01/26 23:02:42 Node 3: Accepted connection from [::1]:59982
+2026/01/26 23:02:46 Node 3: Accepted connection from [::1]:59986
+2026/01/26 23:02:50 Node 3: Accepted connection from [::1]:59990
+2026/01/26 23:02:54 Node 3: Accepted connection from [::1]:59991
+2026/01/26 23:02:58 Node 3: Accepted connection from [::1]:59994
+2026/01/26 23:03:02 Node 3: Accepted connection from [::1]:59996
+2026/01/26 23:03:06 Node 3: Accepted connection from [::1]:59998
+2026/01/26 23:03:10 Node 3: Accepted connection from [::1]:60000
+2026/01/26 23:03:14 Node 3: Accepted connection from [::1]:60002
+2026/01/26 23:03:18 Node 3: Accepted connection from [::1]:60006
+2026/01/26 23:03:22 Node 3: Accepted connection from [::1]:60009
+2026/01/26 23:03:26 Node 3: Accepted connection from [::1]:60011
+2026/01/26 23:03:30 Node 3: Accepted connection from [::1]:60014
+2026/01/26 23:03:34 Node 3: Accepted connection from [::1]:60016
+2026/01/26 23:03:38 Node 3: Accepted connection from [::1]:60020
+2026/01/26 23:03:42 Node 3: Accepted connection from [::1]:60022
+2026/01/26 23:03:46 Node 3: Accepted connection from [::1]:60025
+2026/01/26 23:03:50 Node 3: Accepted connection from [::1]:60027
+2026/01/26 23:03:54 Node 3: Accepted connection from [::1]:60029
+2026/01/26 23:03:58 Node 3: Accepted connection from [::1]:60030
+2026/01/26 23:04:02 Node 3: Accepted connection from [::1]:60033
+2026/01/26 23:04:06 Node 3: Accepted connection from [::1]:60034
+2026/01/26 23:04:10 Node 3: Accepted connection from [::1]:60036
+2026/01/26 23:04:14 Node 3: Accepted connection from [::1]:60041
+2026/01/26 23:04:18 Node 3: Accepted connection from [::1]:60043
+2026/01/26 23:04:22 Node 3: Accepted connection from [::1]:60046
+2026/01/26 23:04:26 Node 3: Accepted connection from [::1]:60048
+2026/01/26 23:04:30 Node 3: Accepted connection from [::1]:60050
+2026/01/26 23:04:34 Node 3: Accepted connection from [::1]:60052
+2026/01/26 23:04:38 Node 3: Accepted connection from [::1]:60057
+2026/01/26 23:04:42 Node 3: Accepted connection from [::1]:60059
+2026/01/26 23:04:46 Node 3: Accepted connection from [::1]:60062
+2026/01/26 23:04:50 Node 3: Accepted connection from [::1]:60063
+2026/01/26 23:04:54 Node 3: Accepted connection from [::1]:60068
+2026/01/26 23:04:58 Node 3: Accepted connection from [::1]:60075
+2026/01/26 23:05:02 Node 3: Accepted connection from [::1]:60080
+2026/01/26 23:05:06 Node 3: Accepted connection from [::1]:60085
+2026/01/26 23:05:10 Node 3: Accepted connection from [::1]:60088
+2026/01/26 23:05:14 Node 3: Accepted connection from [::1]:60092
+2026/01/26 23:05:18 Node 3: Accepted connection from [::1]:60094
+2026/01/26 23:05:22 Node 3: Accepted connection from [::1]:60095
+2026/01/26 23:05:26 Node 3: Accepted connection from [::1]:60098
+2026/01/26 23:05:30 Node 3: Accepted connection from [::1]:60101
+2026/01/26 23:05:34 Node 3: Accepted connection from [::1]:60103
+2026/01/26 23:05:38 Node 3: Accepted connection from [::1]:60105
+2026/01/26 23:05:42 Node 3: Accepted connection from [::1]:60108
+2026/01/26 23:05:46 Node 3: Accepted connection from [::1]:60112
+2026/01/26 23:05:50 Node 3: Accepted connection from [::1]:60115
+2026/01/26 23:05:54 Node 3: Accepted connection from [::1]:60120
+2026/01/26 23:05:55 Node 3: Starting as BACKUP on port 8003
+2026/01/26 23:05:55 Failed to listen on port:listen tcp :8003: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/26 23:05:58 Node 3: Accepted connection from [::1]:60128
+2026/01/26 23:06:02 Node 3: Accepted connection from [::1]:60132
+2026/01/26 23:06:06 Node 3: Accepted connection from [::1]:60134
+2026/01/26 23:06:10 Node 3: Accepted connection from [::1]:60135
+2026/01/26 23:06:14 Node 3: Accepted connection from [::1]:60139
+2026/01/26 23:06:18 Node 3: Accepted connection from [::1]:60141
+2026/01/26 23:06:22 Node 3: Accepted connection from [::1]:60142
+2026/01/26 23:06:26 Node 3: Accepted connection from [::1]:60145
+2026/01/26 23:06:30 Node 3: Accepted connection from [::1]:60147
+2026/01/26 23:06:34 Node 3: Accepted connection from [::1]:60149
+2026/01/26 23:06:38 Node 3: Accepted connection from [::1]:60151
+2026/01/26 23:06:42 Node 3: Accepted connection from [::1]:60153
+2026/01/26 23:06:44 Node 3: Accepted connection from [::1]:60157
+2026/01/26 23:06:44 Node 3: Replication - set users:1
+2026/01/26 23:06:46 Node 3: Accepted connection from [::1]:60160
+2026/01/26 23:06:47 Node 3: Accepted connection from [::1]:60161
+2026/01/26 23:06:47 Node 3: Get called - Bucket: users, Key: 1
+2026/01/26 23:06:50 Node 3: Accepted connection from [::1]:60163
+2026/01/26 23:11:16 Node 3: Starting as BACKUP on port 8003
+2026/01/26 23:11:16 Failed to listen on port:listen tcp :8003: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/26 23:11:26 Node 3: Accepted connection from [::1]:60247
+2026/01/26 23:11:29 Node 3: Accepted connection from [::1]:60248
+2026/01/26 23:11:32 Node 3: Accepted connection from [::1]:60251
+2026/01/26 23:11:35 Node 3: Accepted connection from [::1]:60253
+2026/01/26 23:11:38 Node 3: Accepted connection from [::1]:60254
+2026/01/26 23:11:41 Node 3: Accepted connection from [::1]:60257
+2026/01/26 23:11:44 Node 3: Accepted connection from [::1]:60260
+2026/01/26 23:11:47 Node 3: Accepted connection from [::1]:60263
+2026/01/26 23:11:50 Node 3: Accepted connection from [::1]:60269
+2026/01/26 23:11:52 Node 3: Starting as BACKUP on port 8003
+2026/01/26 23:11:52 Failed to listen on port:listen tcp :8003: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/26 23:11:53 Node 3: Accepted connection from [::1]:60277
+2026/01/26 23:11:56 Node 3: Accepted connection from [::1]:60280
+2026/01/26 23:11:59 Node 3: Accepted connection from [::1]:60283
+2026/01/26 23:12:02 Node 3: Accepted connection from [::1]:60286
+2026/01/26 23:12:05 Node 3: Accepted connection from [::1]:60288
+2026/01/26 23:12:08 Node 3: Accepted connection from [::1]:60291
+2026/01/26 23:12:11 Node 3: Accepted connection from [::1]:60293
+2026/01/26 23:12:14 Node 3: Accepted connection from [::1]:60295
+2026/01/26 23:12:17 Node 3: Accepted connection from [::1]:60298
+2026/01/26 23:12:20 Node 3: Accepted connection from [::1]:60300
+2026/01/26 23:12:23 Node 3: Accepted connection from [::1]:60302
+2026/01/26 23:12:26 Node 3: Accepted connection from [::1]:60304
+2026/01/26 23:12:29 Node 3: Accepted connection from [::1]:60306
+2026/01/26 23:12:32 Node 3: Accepted connection from [::1]:60308
+2026/01/26 23:12:35 Node 3: Accepted connection from [::1]:60310
+2026/01/26 23:12:38 Node 3: Accepted connection from [::1]:60311
+2026/01/26 23:12:41 Node 3: Accepted connection from [::1]:60313
+2026/01/26 23:12:44 Node 3: Accepted connection from [::1]:60317
+2026/01/26 23:12:47 Node 3: Accepted connection from [::1]:60319
+2026/01/26 23:12:50 Node 3: Accepted connection from [::1]:60321
+2026/01/26 23:12:53 Node 3: Accepted connection from [::1]:60323
+2026/01/26 23:12:56 Node 3: Accepted connection from [::1]:60325
+2026/01/26 23:12:59 Node 3: Accepted connection from [::1]:60328
+2026/01/26 23:13:02 Node 3: Accepted connection from [::1]:60330
+2026/01/26 23:13:05 Node 3: Accepted connection from [::1]:60332
+2026/01/26 23:13:08 Node 3: Accepted connection from [::1]:60334
+2026/01/26 23:13:10 Node 3: Accepted connection from [::1]:60337
+2026/01/26 23:13:10 Node 3: Replication - set users:1
+2026/01/26 23:13:11 Node 3: Accepted connection from [::1]:60340
+2026/01/26 23:13:14 Node 3: Accepted connection from [::1]:60343
+2026/01/26 23:13:17 Node 3: Accepted connection from [::1]:60346
+2026/01/26 23:13:20 Node 3: Accepted connection from [::1]:60348
+2026/01/26 23:13:23 Node 3: Accepted connection from [::1]:60350
+2026/01/26 23:13:26 Node 3: Accepted connection from [::1]:60354
+2026/01/26 23:13:26 Node 3: Get called - Bucket: users, Key: 1
+2026/01/26 23:13:26 Node 3: Accepted connection from [::1]:60357
+2026/01/26 23:13:29 Node 3: Accepted connection from [::1]:60358
+2026/01/26 23:13:32 Node 3: Accepted connection from [::1]:60362
+2026/01/26 23:17:41 Node 3: Starting as BACKUP on port 8003
+2026/01/26 23:17:41 Failed to listen on port:listen tcp :8003: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/26 23:17:51 Node 3: Accepted connection from [::1]:60426
+2026/01/26 23:17:54 Node 3: Accepted connection from [::1]:60427
+2026/01/26 23:17:57 Node 3: Accepted connection from [::1]:60430
+2026/01/26 23:18:00 Node 3: Accepted connection from [::1]:60433
+2026/01/26 23:18:03 Node 3: Accepted connection from [::1]:60435
+2026/01/26 23:18:06 Node 3: Accepted connection from [::1]:60440
+2026/01/26 23:18:09 Node 3: Accepted connection from [::1]:60442
+2026/01/26 23:18:12 Node 3: Accepted connection from [::1]:60444
+2026/01/26 23:18:15 Node 3: Accepted connection from [::1]:60447
+2026/01/26 23:18:18 Node 3: Accepted connection from [::1]:60449
+2026/01/26 23:18:21 Node 3: Accepted connection from [::1]:60450
+2026/01/26 23:18:24 Node 3: Accepted connection from [::1]:60454
+2026/01/26 23:18:27 Node 3: Accepted connection from [::1]:60456
+2026/01/26 23:18:30 Node 3: Accepted connection from [::1]:60458
+2026/01/26 23:18:33 Node 3: Accepted connection from [::1]:60459
+2026/01/26 23:18:36 Node 3: Accepted connection from [::1]:60463
+2026/01/26 23:18:39 Node 3: Accepted connection from [::1]:60465
+2026/01/26 23:18:42 Node 3: Accepted connection from [::1]:60469
+2026/01/26 23:18:45 Node 3: Accepted connection from [::1]:60473
+2026/01/26 23:18:48 Node 3: Accepted connection from [::1]:60475
+2026/01/26 23:18:51 Node 3: Accepted connection from [::1]:60477
+2026/01/26 23:18:54 Node 3: Accepted connection from [::1]:60479
+2026/01/26 23:18:57 Node 3: Accepted connection from [::1]:60483
+2026/01/26 23:19:00 Node 3: Accepted connection from [::1]:60486
+2026/01/26 23:20:05 Node 3: Starting as BACKUP on port 8003
+2026/01/26 23:20:05 Node 3: Server started successfully on port 8003
+2026/01/26 23:20:15 Node 3: Starting as BACKUP - will monitor for primary failure
+2026/01/26 23:20:15 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:20:15 Node 3: Election timer started - will timeout in 12s if no heartbeat
+2026/01/26 23:20:15 Node 3: Accepted connection from [::1]:60515
+2026/01/26 23:20:15 Node 3: Received heartbeat from node 1
+2026/01/26 23:20:15 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:20:18 Node 3: Accepted connection from [::1]:60517
+2026/01/26 23:20:18 Node 3: Received heartbeat from node 1
+2026/01/26 23:20:18 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:20:21 Node 3: Accepted connection from [::1]:60519
+2026/01/26 23:20:21 Node 3: Received heartbeat from node 1
+2026/01/26 23:20:21 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:20:24 Node 3: Accepted connection from [::1]:60521
+2026/01/26 23:20:24 Node 3: Received heartbeat from node 1
+2026/01/26 23:20:24 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:20:27 Node 3: Accepted connection from [::1]:60523
+2026/01/26 23:20:27 Node 3: Received heartbeat from node 1
+2026/01/26 23:20:27 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:20:29 Node 3: Accepted connection from [::1]:60527
+2026/01/26 23:20:29 Node 3: Replication - set users:1
+2026/01/26 23:20:30 Node 3: Accepted connection from [::1]:60530
+2026/01/26 23:20:30 Node 3: Received heartbeat from node 1
+2026/01/26 23:20:30 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:20:33 Node 3: Accepted connection from [::1]:60531
+2026/01/26 23:20:33 Node 3: Received heartbeat from node 1
+2026/01/26 23:20:33 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:20:45 Node 3: ELECTION TIMEOUT TRIGGERED - isPrimary=false, inElection=false, lastHeartbeat=12.0005016s ago
+2026/01/26 23:20:45 Node 3: *** STARTING RING ELECTION *** - no heartbeat for 12.0005016s
+2026/01/26 23:20:45 Node 3: Starting ring election
+2026/01/26 23:20:45 Node 3: Accepted connection from [::1]:60535
+2026/01/26 23:20:45 Node 3: Received election message from node 2
+2026/01/26 23:20:45 Node 3: Starting own election (higher ID than 2)
+2026/01/26 23:20:45 Node 3: Failed to connect to next node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:20:45 Node 3: Became COORDINATOR
+2026/01/26 23:20:45 Node 3: Starting ring election
+2026/01/26 23:20:45 Node 3: Starting heartbeat loop - sending every 3s
+2026/01/26 23:20:45 Node 3: Failed to connect to next node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:20:45 Node 3: Became COORDINATOR
+2026/01/26 23:20:45 Node 3: Failed to connect to next node 1 for coordinator message: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:20:45 Node 3: Starting heartbeat loop - sending every 3s
+2026/01/26 23:20:45 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:20:45 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:20:45 Node 3: Successfully registered as primary with metadata service
+2026/01/26 23:20:45 Node 3: Failed to connect to next node 1 for coordinator message: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:20:45 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:20:45 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:20:45 Node 3: Successfully registered as primary with metadata service
+2026/01/26 23:20:48 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:20:48 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:20:48 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:20:48 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:20:51 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:20:51 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:20:51 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:20:51 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:20:54 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:20:54 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:20:54 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:20:54 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:20:57 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:20:57 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:20:57 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:20:57 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:00 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:00 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:00 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:00 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:03 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:03 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:03 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:03 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:06 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:06 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:06 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:06 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:09 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:09 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:09 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:09 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:12 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:12 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:12 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:12 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:15 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:15 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:15 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:15 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:18 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:18 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:18 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:18 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:21 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:21 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:21 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:21 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:24 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:24 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:24 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:24 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:27 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:27 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:27 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:27 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:30 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:30 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:30 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:30 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:33 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:33 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:33 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:33 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:36 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:36 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:36 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:36 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:39 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:39 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:39 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:39 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:42 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:42 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:42 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:42 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:45 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:45 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:45 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:45 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:46 Node 3: Accepted connection from [::1]:60683
+2026/01/26 23:21:46 Node 3: Set called - Bucket: users, Key: 1
+2026/01/26 23:21:46 Failed to connect to backup node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:46 Successfully replicated set to node 2
+2026/01/26 23:21:48 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:48 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:48 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:48 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:51 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:51 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:51 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:51 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:54 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:54 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:54 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:54 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:57 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:57 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:21:57 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:21:57 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:00 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:00 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:00 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:00 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:03 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:03 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:03 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:03 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:06 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:06 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:06 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:06 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:09 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:09 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:09 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:09 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:12 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:12 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:12 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:12 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:15 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:15 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:15 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:15 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:16 Node 3: Accepted connection from [::1]:60751
+2026/01/26 23:22:16 Node 3: Get called - Bucket: users, Key: 1
+2026/01/26 23:22:18 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:18 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:18 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:18 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:21 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:21 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:21 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:21 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:24 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:24 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:24 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:24 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:27 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:27 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:27 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:27 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:30 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:30 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:30 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:30 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:33 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:33 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:33 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:33 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:36 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:36 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:36 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:36 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:39 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:39 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:39 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:39 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:42 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:42 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:42 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:42 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:45 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:45 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:45 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:45 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:48 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:48 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:48 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:48 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:51 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:51 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:51 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:51 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:54 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:54 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:54 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:54 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:57 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:57 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:22:57 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:22:57 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:00 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:00 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:00 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:00 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:03 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:03 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:03 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:03 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:06 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:06 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:06 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:06 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:09 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:09 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:09 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:09 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:12 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:12 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:12 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:12 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:15 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:15 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:15 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:15 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:18 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:18 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:18 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:18 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:21 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:21 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:21 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:21 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:24 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:24 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:24 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:24 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:27 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:27 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:27 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:27 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:30 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:30 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:30 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:30 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:33 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:33 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:33 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:33 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:36 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:36 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:36 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:36 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:39 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:39 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:39 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:39 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:42 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:42 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:42 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:42 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:45 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:45 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:45 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:45 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:48 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:48 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:48 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:48 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:51 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:51 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:51 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:51 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:54 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:54 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:54 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:54 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:57 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:57 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:23:57 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:23:57 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:00 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:00 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:00 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:00 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:03 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:03 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:03 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:03 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:06 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:06 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:06 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:06 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:09 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:09 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:09 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:09 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:12 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:12 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:12 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:12 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:15 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:15 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:15 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:15 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:18 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:18 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:18 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:18 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:21 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:21 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:21 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:21 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:24 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:24 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:24 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:24 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:27 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:27 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:27 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:27 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:30 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:30 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:30 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:30 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:33 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:33 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:24:33 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:24:33 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:25:10 Node 3: Starting as BACKUP on port 8003
+2026/01/26 23:25:10 Node 3: Server started successfully on port 8003
+2026/01/26 23:25:20 Node 3: Starting as BACKUP - will monitor for primary failure
+2026/01/26 23:25:20 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:25:20 Node 3: Election timer started - will timeout in 12s if no heartbeat
+2026/01/26 23:25:20 Node 3: Accepted connection from [::1]:61066
+2026/01/26 23:25:20 Node 3: Received heartbeat from node 1
+2026/01/26 23:25:20 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:25:23 Node 3: Accepted connection from [::1]:61068
+2026/01/26 23:25:23 Node 3: Received heartbeat from node 1
+2026/01/26 23:25:23 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:25:26 Node 3: Accepted connection from [::1]:61071
+2026/01/26 23:25:26 Node 3: Received heartbeat from node 1
+2026/01/26 23:25:26 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:25:29 Node 3: Accepted connection from [::1]:61073
+2026/01/26 23:25:29 Node 3: Received heartbeat from node 1
+2026/01/26 23:25:29 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:25:32 Node 3: Accepted connection from [::1]:61074
+2026/01/26 23:25:32 Node 3: Received heartbeat from node 1
+2026/01/26 23:25:32 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:25:35 Node 3: Accepted connection from [::1]:61078
+2026/01/26 23:25:35 Node 3: Received heartbeat from node 1
+2026/01/26 23:25:35 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:25:38 Node 3: Accepted connection from [::1]:61080
+2026/01/26 23:25:38 Node 3: Received heartbeat from node 1
+2026/01/26 23:25:38 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:25:41 Node 3: Accepted connection from [::1]:61083
+2026/01/26 23:25:41 Node 3: Received heartbeat from node 1
+2026/01/26 23:25:41 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:25:44 Node 3: Accepted connection from [::1]:61085
+2026/01/26 23:25:44 Node 3: Received heartbeat from node 1
+2026/01/26 23:25:44 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:25:47 Node 3: Accepted connection from [::1]:61087
+2026/01/26 23:25:47 Node 3: Received heartbeat from node 1
+2026/01/26 23:25:47 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:25:50 Node 3: Accepted connection from [::1]:61091
+2026/01/26 23:25:50 Node 3: Received heartbeat from node 1
+2026/01/26 23:25:50 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:25:53 Node 3: Accepted connection from [::1]:61093
+2026/01/26 23:25:53 Node 3: Received heartbeat from node 1
+2026/01/26 23:25:53 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:25:56 Node 3: Accepted connection from [::1]:61095
+2026/01/26 23:25:56 Node 3: Received heartbeat from node 1
+2026/01/26 23:25:56 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:25:59 Node 3: Accepted connection from [::1]:61097
+2026/01/26 23:25:59 Node 3: Received heartbeat from node 1
+2026/01/26 23:25:59 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:26:02 Node 3: Accepted connection from [::1]:61100
+2026/01/26 23:26:02 Node 3: Received heartbeat from node 1
+2026/01/26 23:26:02 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:26:05 Node 3: Accepted connection from [::1]:61102
+2026/01/26 23:26:05 Node 3: Received heartbeat from node 1
+2026/01/26 23:26:05 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:26:08 Node 3: Accepted connection from [::1]:61103
+2026/01/26 23:26:08 Node 3: Received heartbeat from node 1
+2026/01/26 23:26:08 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:26:11 Node 3: Accepted connection from [::1]:61106
+2026/01/26 23:26:11 Node 3: Received heartbeat from node 1
+2026/01/26 23:26:11 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:26:14 Node 3: Accepted connection from [::1]:61108
+2026/01/26 23:26:14 Node 3: Received heartbeat from node 1
+2026/01/26 23:26:14 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:26:17 Node 3: Accepted connection from [::1]:61111
+2026/01/26 23:26:17 Node 3: Received heartbeat from node 1
+2026/01/26 23:26:17 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:26:20 Node 3: Accepted connection from [::1]:61114
+2026/01/26 23:26:20 Node 3: Received heartbeat from node 1
+2026/01/26 23:26:20 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:26:23 Node 3: Accepted connection from [::1]:61116
+2026/01/26 23:26:23 Node 3: Received heartbeat from node 1
+2026/01/26 23:26:23 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:26:25 Node 3: Accepted connection from [::1]:61120
+2026/01/26 23:26:25 Node 3: Replication - set users:1
+2026/01/26 23:26:26 Node 3: Accepted connection from [::1]:61122
+2026/01/26 23:26:26 Node 3: Received heartbeat from node 1
+2026/01/26 23:26:26 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:26:29 Node 3: Accepted connection from [::1]:61124
+2026/01/26 23:26:29 Node 3: Received heartbeat from node 1
+2026/01/26 23:26:29 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:26:32 Node 3: Accepted connection from [::1]:61128
+2026/01/26 23:26:32 Node 3: Received heartbeat from node 1
+2026/01/26 23:26:32 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:26:35 Node 3: Accepted connection from [::1]:61130
+2026/01/26 23:26:35 Node 3: Received heartbeat from node 1
+2026/01/26 23:26:35 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:26:38 Node 3: Accepted connection from [::1]:61132
+2026/01/26 23:26:38 Node 3: Received heartbeat from node 1
+2026/01/26 23:26:38 Node 3: Election timer reset - will trigger in 12s
+2026/01/26 23:26:50 Node 3: ELECTION TIMEOUT TRIGGERED - isPrimary=false, inElection=false, lastHeartbeat=12.0001325s ago
+2026/01/26 23:26:50 Node 3: *** STARTING RING ELECTION *** - no heartbeat for 12.0001325s
+2026/01/26 23:26:50 Node 3: Starting ring election
+2026/01/26 23:26:50 Node 3: Accepted connection from [::1]:61144
+2026/01/26 23:26:50 Node 3: Received election message from node 2
+2026/01/26 23:26:50 Node 3: Starting own election (higher ID than 2)
+2026/01/26 23:26:50 Node 3: Failed to connect to next node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:26:50 Node 3: Became COORDINATOR
+2026/01/26 23:26:50 Node 3: Starting heartbeat loop - sending every 3s
+2026/01/26 23:26:50 Node 3: Starting ring election
+2026/01/26 23:26:50 Node 3: Failed to connect to next node 1 for coordinator message: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:26:50 Node 3: Failed to connect to next node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:26:50 Node 3: Became COORDINATOR
+2026/01/26 23:26:50 Node 3: Starting heartbeat loop - sending every 3s
+2026/01/26 23:26:50 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:26:50 Node 3: Successfully registered as primary with metadata service
+2026/01/26 23:26:50 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:26:50 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:26:50 Node 3: Successfully registered as primary with metadata service
+2026/01/26 23:26:50 Node 3: Failed to connect to next node 1 for coordinator message: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:26:50 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:26:53 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:26:53 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:26:53 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:26:53 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:26:56 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:26:56 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:26:56 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:26:56 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:26:59 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:26:59 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:26:59 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:26:59 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:02 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:02 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:02 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:02 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:04 Node 3: Accepted connection from [::1]:61189
+2026/01/26 23:27:04 Node 3: Set called - Bucket: users, Key: 1
+2026/01/26 23:27:04 Failed to connect to backup node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:04 Successfully replicated set to node 2
+2026/01/26 23:27:05 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:05 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:05 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:05 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:08 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:08 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:08 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:08 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:08 Node 3: Accepted connection from [::1]:61206
+2026/01/26 23:27:08 Node 3: Get called - Bucket: users, Key: 1
+2026/01/26 23:27:09 Node 3: Accepted connection from [::1]:61208
+2026/01/26 23:27:09 Node 3: Get called - Bucket: users, Key: 1
+2026/01/26 23:27:11 Node 3: Accepted connection from [::1]:61210
+2026/01/26 23:27:11 Node 3: Get called - Bucket: users, Key: 1
+2026/01/26 23:27:11 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:11 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:11 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:11 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:14 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:14 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:14 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:14 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:17 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:17 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:17 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:17 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:20 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:20 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:20 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:20 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:23 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:23 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:23 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:23 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:26 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:26 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:26 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:26 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:29 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:29 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:29 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:29 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:32 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:32 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:32 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:32 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:35 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:35 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:35 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:35 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:38 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:38 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:38 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:38 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:41 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:41 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:41 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:41 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:44 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:44 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:44 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:44 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:47 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:47 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:47 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:47 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:50 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:50 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:50 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:50 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:53 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:53 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:53 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:53 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:56 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:56 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:56 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:56 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:59 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:59 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:27:59 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:27:59 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:02 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:02 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:02 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:02 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:05 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:05 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:05 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:05 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:08 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:08 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:08 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:08 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:11 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:11 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:11 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:11 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:14 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:14 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:14 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:14 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:17 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:17 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:17 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:17 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:20 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:20 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:20 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:20 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:23 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:23 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:23 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:23 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:26 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:26 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:26 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:26 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:29 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:29 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:29 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:29 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:32 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:32 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:32 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:32 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:35 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:35 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:35 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:35 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:38 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:38 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:38 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:38 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:41 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:41 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:41 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:41 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:44 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:44 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:44 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:44 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:47 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:47 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:47 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:47 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:50 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:50 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:50 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:50 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:53 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:53 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:53 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:53 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:56 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:56 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:56 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:56 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:59 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:59 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:28:59 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:28:59 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:02 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:02 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:02 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:02 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:05 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:05 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:05 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:05 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:08 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:08 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:08 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:08 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:11 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:11 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:11 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:11 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:14 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:14 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:14 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:14 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:17 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:17 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:17 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:17 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:20 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:20 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:20 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:20 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:23 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:23 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:23 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:23 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:26 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:26 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:26 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:26 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:29 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:29 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:29 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:29 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:32 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:32 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:32 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:32 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:35 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:35 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:35 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:35 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:38 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:38 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:38 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:38 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:41 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:41 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:41 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:41 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:44 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:44 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:44 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:44 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:47 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:47 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:47 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:47 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:50 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:50 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:50 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:50 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:53 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:53 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:53 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:53 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:56 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:56 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:56 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:56 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:59 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:59 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:29:59 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:29:59 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:02 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:02 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:02 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:02 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:05 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:05 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:05 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:05 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:08 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:08 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:08 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:08 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:11 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:11 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:11 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:11 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:14 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:14 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:14 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:14 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:17 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:17 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:17 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:17 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:20 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:20 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:20 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:20 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:23 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:23 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:23 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:23 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:26 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:26 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:26 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:26 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:29 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:29 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:29 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:29 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:32 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:32 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:32 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:32 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:35 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:35 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:35 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:35 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:38 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:38 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:38 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:38 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:41 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:41 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:41 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:41 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:44 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:44 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:44 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:44 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:47 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:47 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:47 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:47 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:50 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:50 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:50 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:50 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:53 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:53 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:53 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:53 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:56 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:56 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:56 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:56 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:59 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:59 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:30:59 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:30:59 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:02 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:02 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:02 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:02 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:05 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:05 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:05 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:05 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:08 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:08 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:08 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:08 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:11 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:11 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:11 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:11 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:14 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:14 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:14 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:14 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:17 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:17 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:17 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:17 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:20 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:20 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:20 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:20 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:23 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:23 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:23 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:23 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:26 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:26 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:26 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:26 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:29 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:29 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:29 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:29 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:32 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:32 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:32 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:32 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:35 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:35 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:35 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:35 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:38 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:38 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:38 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:38 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:41 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:41 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:41 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:41 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:44 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:44 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:44 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:44 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:47 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:47 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:47 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:47 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:50 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:50 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:50 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:50 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:53 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:53 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:53 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:53 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:56 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:56 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:56 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:56 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:59 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:59 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:31:59 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:31:59 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:02 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:02 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:02 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:02 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:05 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:05 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:05 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:05 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:08 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:08 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:08 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:08 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:11 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:11 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:11 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:11 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:14 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:14 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:14 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:14 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:17 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:17 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:17 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:17 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:20 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:20 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:20 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:20 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:23 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:23 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:23 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:23 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:26 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:26 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:26 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:26 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:29 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:29 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:29 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:29 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:32 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:32 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:32 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:32 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:35 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:35 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:35 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:35 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:38 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:38 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:38 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:38 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:41 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:41 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:41 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:41 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:44 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:44 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:44 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:44 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:47 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:47 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:47 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:47 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:50 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:50 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:50 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:50 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:53 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:53 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:53 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:53 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:56 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:56 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:56 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:56 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:59 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:59 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:32:59 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:32:59 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:02 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:02 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:02 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:02 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:05 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:05 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:05 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:05 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:08 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:08 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:08 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:08 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:11 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:11 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:11 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:11 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:14 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:14 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:14 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:14 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:17 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:17 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:17 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:17 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:20 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:20 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:20 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:20 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:23 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:23 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:23 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:23 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:26 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:26 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:26 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:26 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:29 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:29 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:29 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:29 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:32 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:32 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:32 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:32 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:35 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:35 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:35 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:35 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:38 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:38 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:38 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:38 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:41 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:41 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:41 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:41 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:44 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:44 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:44 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:44 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:47 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:47 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:47 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:47 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:50 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:50 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:50 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:50 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:53 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:53 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:53 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:53 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:56 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:56 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:56 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:56 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:59 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:59 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:33:59 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:33:59 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:02 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:02 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:02 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:02 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:05 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:05 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:05 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:05 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:08 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:08 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:08 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:08 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:11 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:11 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:11 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:11 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:14 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:14 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:14 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:14 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:17 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:17 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:17 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:17 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:20 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:20 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:20 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:20 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:23 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:23 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:23 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:23 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:26 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:26 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:26 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:26 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:29 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:29 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:29 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:29 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:32 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:32 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:32 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:32 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:35 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:35 Node 3: Heartbeat sent successfully to Node 2
+2026/01/26 23:34:35 Node 3: Failed to send heartbeat to Node 1: dial tcp [::1]:8001: connectex: No connection could be made because the target machine actively refused it.
+2026/01/26 23:34:35 Node 3: Heartbeat sent successfully to Node 2
